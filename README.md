@@ -132,9 +132,6 @@ The code for these is private. Each link opens the case study.
 
 ![Contributions in the last year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DoniaBatool&theme=default)
 
-![Top languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DoniaBatool&theme=default)
-![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DoniaBatool&theme=default)
-
 ## Work with me
 
 I run [**NovaFlow**](https://novaflow-ai-rho.vercel.app), where I offer AI automation and software development services to businesses.
