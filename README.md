@@ -1,25 +1,45 @@
-# About Me
+# Donia Batool
 
-I’m Donia Batool, an AI-powered Web Developer & Agentic AI Engineer based in Karachi. I specialize in building scalable, intelligent web applications that integrate AI-driven automation and sustainable design principles. My toolkit includes:
+**Agentic AI & Full-Stack Engineer** · Karachi, Pakistan · Open to remote work
 
-- **Frontend & Full-Stack**: Next.js, TypeScript, JavaScript, HTML/CSS, WordPress, Streamlit/Chainlit for interactive apps.
-- **Backend & Integrations**: Supabase, FastAPI, Stripe, Nodemailer, EmailJS, ShipEngine, third-party APIs (weather, search).
-- **AI & RAG Systems**: OpenAI Agent SDK, Pinecone, ChromaDB, LangChain, CrewAI, LLM optimization (Gemini, OpenAI, Grok, DeepSeek).
-- **DevOps & Infrastructure**: Vercel, Netlify, exploring Docker & Kubernetes for containerized deployments.
-- **UI/UX & Design**: Figma for pixel-perfect, accessible interfaces.
-- **Context & Tools**: Extensive use of RunContextWrapper patterns, modular agent workflows (triage, handoffs), structured outputs with Pydantic, and tracing/debugging agent logic.
+I build AI agents, RAG systems and the full-stack products around them: CRMs, ERPs, fintech backends and mobile apps.
 
-I’m currently a senior student in the Governor’s Initiative for Agentic AI and engaged in the Presidential AI Program, continuously learning and adding new experiments to my GitHub:
-[github.com/DoniaBatool/openai_agent_sdk](https://github.com/DoniaBatool/openai_agent_sdk)
+[Portfolio](https://donia-portfolio-one.vercel.app) · [NovaFlow](https://novaflow-ai-rho.vercel.app) · [LinkedIn](https://www.linkedin.com/in/donia-batool-b6b7a5342) · [Email](mailto:donia1510aptech@gmail.com) · [Resume](https://donia-portfolio-one.vercel.app/resume.pdf)
 
-Notable projects:
-- **Jinnah Iqbal Agentic Podcast**: An autonomous AI-driven podcast assistant.
-- **Eggspert AI (Poultry RAG Chatbot)**, **Cupping RAG Bot**, **NUTRI_BOT**: Real-world retrieval-augmented chatbots.
-- **OpenAI Agent Experiments**: Simple agents, multi-agent handoff flows, tracing, structured output demos.
+## Products I'm building
 
-I’m passionate about pushing the boundaries of AI-powered web solutions with a focus on sustainability and impact. Here on Medium, I share my experiments, insights, and tutorials around the OpenAI Agents SDK and related AI/web technologies. Feel free to connect:
-- GitHub: [DoniaBatool](https://github.com/DoniaBatool)
-- LinkedIn: [linkedin.com/in/donia-batool-b6b7a5342](https://www.linkedin.com/in/donia-batool-b6b7a5342)
-- Twitter: [@DoniaBatool](https://twitter.com/DoniaBatool)
+The code for these is private. Each link opens the case study.
 
-Let’s explore agentic AI and web development together—follow for updates and deep dives as I continuously add new examples and projects!
+| Product | What it does | Built with |
+|---|---|---|
+| [**BestPay**](https://donia-portfolio-one.vercel.app/projects/bestpay) | Digital wallet simulation with a double-entry ledger, fraud scoring and reconciliation | Go, Python, PostgreSQL, NATS, Flutter |
+| [**ChairFill**](https://donia-portfolio-one.vercel.app/projects/slotrefill) | Co-built CRM that helps UK dental clinics fill cancelled appointments from their waitlist | Next.js, TypeScript, Supabase, Brevo |
+| [**QuoteKeys**](https://donia-portfolio-one.vercel.app/projects/quotekeys) | Drafts car-dealer outreach, turns the replies into structured quotes and compares them | FastAPI, Next.js, OpenAI, PostgreSQL |
+| [**ASAP!**](https://donia-portfolio-one.vercel.app/projects/asap-school-van-tracker) | School van tracking for parents and drivers, with live GPS and NFC check-ins *(in development)* | React Native, Fastify, Socket.io, Redis |
+| [**FoodOps ERP**](https://donia-portfolio-one.vercel.app/projects/foodops-erp) | ERP for small food and drink producers, with lot tracking and costing *(in development)* | Next.js, Supabase, Drizzle ORM |
+
+## Open code
+
+| Repository | What it does | Built with |
+|---|---|---|
+| [**ARIA, Real Estate Agent**](https://github.com/DoniaBatool/Real-Estate-Scraper-Agent) | AI agent that browses property sites live and returns matching listings in chat | OpenAI Agents SDK, Stagehand, FastAPI, Next.js |
+| [**Medical Image Diagnosis**](https://github.com/DoniaBatool/medical-image-diagnosis) | Chest X-ray and brain MRI classification with Grad-CAM heatmaps *(demo, not for clinical use)* | PyTorch, DenseNet121, GPT-4o, FastAPI |
+| [**Digital Agent Factory**](https://github.com/DoniaBatool/My-Agent-Factory-Digital-FTEs-) | Specialist coding agents and reusable skills for spec-driven, tested development | Claude Code, Python, pytest |
+| [**GoHighLevel MCP Server**](https://github.com/DoniaBatool/MCP-Server-Multi-tenant-) | Multi-tenant server that lets Claude work with a GoHighLevel CRM account | TypeScript, Node.js, MCP |
+| [**TaxMind AI**](https://github.com/DoniaBatool/Taxmind-AI) | Reviews tax returns for accounting firms, flags issues and produces PDF reports | FastAPI, React, OpenAI |
+| [**VirtualFit**](https://github.com/DoniaBatool/virtualfit) | Virtual try-on for clothes, bags, makeup, hats and shoes | Next.js, FastAPI, YouCam API |
+
+## Tech stack
+
+- **Languages:** Python, TypeScript, Go, Dart
+- **AI:** OpenAI Agents SDK, Claude API, MCP, LangChain, RAG (pgvector, Qdrant, Pinecone)
+- **Backend:** FastAPI, Node.js, Fastify, PostgreSQL, Supabase, Redis, NATS
+- **Frontend and mobile:** Next.js, React, Tailwind CSS, React Native, Flutter
+- **Automation:** n8n, GoHighLevel, Twilio
+- **Infrastructure:** Docker, Kubernetes, Vercel, Google Cloud, Prometheus, Grafana
+
+## Work with me
+
+I run [**NovaFlow**](https://novaflow-ai-rho.vercel.app), where I offer AI automation and software development services to businesses.
+
+I'm open to remote engineering roles and client projects in AI agents, workflow automation and full-stack development. The best way to reach me is [email](mailto:donia1510aptech@gmail.com) or [LinkedIn](https://www.linkedin.com/in/donia-batool-b6b7a5342).
