@@ -19,7 +19,7 @@ Notable projects:
 
 I’m passionate about pushing the boundaries of AI-powered web solutions with a focus on sustainability and impact. Here on Medium, I share my experiments, insights, and tutorials around the OpenAI Agents SDK and related AI/web technologies. Feel free to connect:
 - GitHub: [DoniaBatool](https://github.com/DoniaBatool)
-- LinkedIn: [linkedin.com/in/donia-batool-327187225](https://www.linkedin.com/in/donia-batool-327187225)
+- LinkedIn: [linkedin.com/in/donia-batool-b6b7a5342](https://www.linkedin.com/in/donia-batool-b6b7a5342)
 - Twitter: [@DoniaBatool](https://twitter.com/DoniaBatool)
 
 Let’s explore agentic AI and web development together—follow for updates and deep dives as I continuously add new examples and projects!
