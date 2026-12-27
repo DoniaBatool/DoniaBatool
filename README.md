@@ -89,6 +89,7 @@ The code for these is private. Each link opens the case study.
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-F2622E?style=for-the-badge)
 ![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 **Automation and integrations**
 
