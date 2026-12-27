@@ -10,17 +10,16 @@ As a polyglot engineer, I pick the language that fits the job. I work in Python,
 
 ## Products I have built
 
-The code for these is private. Each link opens a case study or the product site.
+The code for these is private. Each link opens the case study.
 
 | Product | What it does | Built with |
 |---|---|---|
 | [**BestPay**](https://donia-portfolio-one.vercel.app/projects/bestpay) | Digital wallet simulation with a double-entry ledger, fraud scoring and reconciliation | Go, Python, PostgreSQL, NATS, Flutter |
 | [**ChairFill**](https://donia-portfolio-one.vercel.app/projects/slotrefill) | Co-built CRM that helps UK dental clinics fill cancelled appointments from their waitlist | Next.js, TypeScript, Supabase, Brevo |
 | [**QuoteKeys**](https://donia-portfolio-one.vercel.app/projects/quotekeys) | Drafts car-dealer outreach, turns the replies into structured quotes and compares them | FastAPI, Next.js, OpenAI, PostgreSQL |
-| [**Ilmora**](https://ilmora-website-eta.vercel.app) | Software platform for schools: van tracking, virtual classrooms and an AI assistant that answers from the school's own documents *(in development)* | React Native, Fastify, PostgreSQL |
-| [**ASAP!**](https://donia-portfolio-one.vercel.app/projects/asap-school-van-tracker) | Ilmora's first product: school van tracking for parents and drivers, with live GPS and NFC check-ins *(in development)* | React Native, Fastify, Socket.io, Redis |
+| [**ASAP!**](https://donia-portfolio-one.vercel.app/projects/asap-school-van-tracker) | School van tracking for parents and drivers, with live GPS and NFC check-ins *(in development)* | React Native, Fastify, Socket.io, Redis |
 | [**FoodOps ERP**](https://donia-portfolio-one.vercel.app/projects/foodops-erp) | ERP for small food and drink producers, with lot tracking and costing *(in development)* | Next.js, Supabase, Drizzle ORM |
-| **Multi-Agent Dental System** | A supervisor and five AI agents for dental clinics, covering calls, cancelled slots, recalls, reviews and owner reports. Booking core built and tested *(agents in development)* | Python, FastAPI, SQLAlchemy, PostgreSQL |
+| [**FlowForge**](https://donia-portfolio-one.vercel.app/projects/crm-agentic-system) | Multi-agent CRM system: an orchestrator routes each request to specialist agents for lead scraping, outreach, bookings and workflow debugging | Claude API, Next.js, Node.js, MCP, Playwright |
 
 ## Open code
 
