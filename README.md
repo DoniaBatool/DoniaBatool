@@ -130,10 +130,16 @@ The code for these is private. Each link opens the case study.
 
 ## GitHub activity
 
-![Contributions in the last year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DoniaBatool&theme=default)
+![Contributions in the last year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DoniaBatool&theme=github_dark)
 
 ## Work with me
 
 I run [**NovaFlow**](https://novaflow-ai-rho.vercel.app), where I offer AI automation and software development services to businesses.
 
-I'm open to remote engineering roles and client projects in AI agents, workflow automation and full-stack development. The best way to reach me is [email](mailto:donia1510aptech@gmail.com) or [LinkedIn](https://www.linkedin.com/in/donia-batool-b6b7a5342).
+I'm open to remote engineering roles and client projects in AI agents, workflow automation and full-stack development.
+
+## Connect with me
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:donia1510aptech@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/donia-batool-b6b7a5342)
+[![Portfolio](https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge)](https://donia-portfolio-one.vercel.app)
